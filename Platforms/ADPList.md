@@ -50,3 +50,8 @@ The platform currently experiences a clear **oversupply of mentors relative to a
 
 ### Personal Notes / Experience
 *To be filled out based on personal experience.*
+
+### ADPList vs. MentorCruise
+While both platforms connect you with tech professionals, they operate on completely different business models and serve different needs:
+* **ADPList:** 100% Free, volunteer-based, and best for one-off sessions, quick resume reviews, or casual networking. However, finding consistent, long-term mentorship can be difficult due to high demand and no financial accountability.
+* **MentorCruise:** A paid, subscription-based marketplace (typically $70-$450/month per mentor). Best for serious, long-term career growth where you need high accountability, structured guidance, and a dedicated mentor who is financially incentivized to help you succeed.
